@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Moody ❤️</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #ff9aaf, #ffd6e0);
+
+  font-family: Georgia, serif;
+
+  color: white;
+
+  text-align: center;
+
+  overflow-x: hidden;
+
+}
+
+.container {
+
+  padding: 35px 20px;
+
+  max-width: 550px;
+
+  margin: auto;
+
+}
+
+h1 {
+
+  font-size: 35px;
+
+  text-shadow: 2px 2px 8px #d45b7b;
+
+}
+
+p {
+
+  font-size: 20px;
+
+}
+
+img {
+
+  width: 90%;
+
+  max-width: 350px;
+
+  border: 5px solid white;
+
+  border-radius: 25px;
+
+  box-shadow: 0 5px 25px #d45b7b;
+
+  margin: 20px 0;
+
+}
+
+.message {
+
+  background: rgba(255,255,255,0.2);
+
+  padding: 22px;
+
+  border-radius: 20px;
+
+  font-size: 19px;
+
+  line-height: 1.8;
+
+  box-shadow: 0 5px 20px #d45b7b;
+
+}
+
+button {
+
+  background: #ff477e;
+
+  color: white;
+
+  border: none;
+
+  padding: 15px 30px;
+
+  border-radius: 30px;
+
+  font-size: 18px;
+
+  margin-top: 25px;
+
+  cursor: pointer;
+
+}
+
+#extra {
+
+  display: none;
+
+  font-size: 23px;
+
+  margin-top: 25px;
+
+}
+
+.heart {
+
+  position: fixed;
+
+  bottom: -30px;
+
+  animation: float 5s linear forwards;
+
+  pointer-events: none;
+
+}
+
+@keyframes float {
+
+  to {
+
+    transform: translateY(-110vh) rotate(360deg);
+
+    opacity: 0;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>I'm Sorry Moody ❤️</h1>
+
+<p>You mean so much to me ♡</p>
+
+<img src="couple.png" alt="Our picture">
+
+<div class="message">
+
+I'm sorry Moody I didn't mean to upset you I really love you so much I know saying that you don't know how to choose the right time isn't an excuse my love but I was just stressed because of my exam I'm really sorry baby I love you so much ❤️
+
+</div>
+
+<button onclick="showLove()">Click Here My Love ❤️</button>
+
+<div id="extra">
+
+I LOVE YOU MOODY ❤️
+
+<br>
+
+Please don't be upset with me ♡
+
+</div>
+
+</div>
+
+<script>
+
+function showLove() {
+
+  document.getElementById("extra").style.display = "block";
+
+}
+
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 5000);
+
+}
+
+setInterval(createHeart, 400);
+
+</script>
+
+</body>
+
+</html>
